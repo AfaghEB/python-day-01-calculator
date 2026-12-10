@@ -36,6 +36,7 @@ gastos = float(input("Gastos por el proyecto: "))
 impuestos_pct = float(input("Impuestos (%): "))
 #input para escribir los datos
 #float conviertie lo que escribiste en numero decimal
+#int numero entero
 bruto = horas * tarifa_hora
 base_imponible = bruto - gastos
 impuestos = base_imponible * (impuestos_pct/100)
